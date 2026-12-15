@@ -38,3 +38,11 @@
 对 [Windows](Windows.md) 中的乘积谱，还应比较 [有限循环群直积中的方盒谱](https://arxiv.org/abs/1602.03165)、[测度之谱的平铺性质](https://arxiv.org/abs/1210.8340) 和 [Lagarias 与 Wang 的普适谱](https://websites.umich.edu/lagarias/doc/fuglede.pdf)。方盒情形与差集避零的基本填充论证不能计作独创。进一步比对应关注仅要求一个因子有避零窗、余因子仅要求满谱有共同补集时的组合规则。
 
 本次读取的部分 arXiv 列表只显示至 12 月 14 日。检索结果受索引收录、时区和仓库可见性限制。没有检到同一定理不足以判定首创。
+
+## 固定基数与混合基数的对照
+
+[固定基数的归约](FiniteReduction.md) 把所有正整数群阶上的谱集 CM 检验压到一个显式模数上。相关检索组合还包括 fixed cardinality、bounded conductor、finitely many cyclic groups、height、Mann、decision procedure 和 finite reduction。比较时需要分别核对只关于一种给定谱矩阵的降阶、有限个群阶的归约、单个模数的归约、带显式估计的可执行判定，以及从判定为真到平铺的方向。这里没有认定这些层次中的任何一个享有优先权。尤其应防止把有穷可判定理解成小基数以外的穷举在算力上可行。
+
+近期新增的检索对象包括 [Fang & Fox 的 180 阶结果](https://github.com/ShadowAlzazel/Fang-and-Fox-Lemma-Office/tree/main/results/fuglede-dim1)、[Research1 的素数幂项目](https://github.com/ConfusedDuckCollectibles/Research1/tree/main/breakthroughs/fuglede-prime-power) 和 [有限群平铺项目](https://github.com/0thernes/fuglede-spectral-tiling-frontier)。只核对了这些仓库的索引或项目说明。伴随正定函数、一般有限群和直积群上的例子需要检查对象与群结构，不能据标题推断存在有限循环谱集不平铺。
+
+[混合基数](ThreeMixed.md) 与 [横截谱](ThreeTransversal.md) 的条件可与 [Uyar 作者项目](https://github.com/aliuyar1234/fuglede-cyclic-pnm-lean4) 的指定基数部分逐项比较。设 \(N=2^u r^a d\)，\(m=r^e d\)，且 \(r,d\) 奇、互素。其指定基数结论中 \(2^u<r\) 与这里不限制 \(u\) 而要求 \(d<r\) 的区域有交有别。对 \(d=s>r\) 为素数的横截谱结论，仍需核对其他来源中的谱形状条件。素数幂基数共同补集可以对照 Malikiosis 第 6.1 定理的证明和现有奇因子删去结果，详见 [ThreeUniversal](ThreeUniversal.md)。这些比较只界定本次阅读所能确认的范围。

@@ -2,10 +2,19 @@
 
 Research in progress on the spectral-to-tiling direction of Fuglede's conjecture. **The general one-dimensional problem remains open in this project.** Results here concern finite cyclic groups. The repository includes AI-assisted proofs and notes. No peer review or priority claim is implied.
 
+## A finite test for each cardinality
+
+[Single-modulus theorem and proof guide](Manuscripts/FiniteReduction.md) · [Lean statement](Lean/FugledeFixed.lean) · [Exact integer algorithm](Lean/FugledeExact.lean)
+
+Fix a positive cardinality $m$. To test the Coven–Meyerowitz conditions for spectral lists on **every** finite cyclic group it suffices to test one explicit group of order $M(m)$. A successful test implies a tiling for every such list, by [finite_to_tiling](Lean/FugledeFiniteTiling.lean). This is a finite reduction. The generic exhaustive evaluation is already expensive at small sizes. Only the tiny smoke tests for $m=1,2,3$ have been run in full here.
+
 ## Checked paths from cyclic row orthogonality
 
 | Topic | Lean entry point | Mathematical notes |
 | --- | --- | --- |
+| All-prime depth bound, binary compression and integer Fourier tests | [trials](Lean/FugledeWidthTrial.lean), [trial](Lean/FugledeBinaryBound.lean), [check_iff](Lean/FugledeBinaryDifference.lean) | [Width](Manuscripts/Width.md) and [Binary](Manuscripts/Binary.md) |
+| Common complements for mixed cardinality with a saturated factor and arbitrarily large omitted prime power | [mixed_small](Lean/FugledeThreeMixed.lean), [transversal_tiles](Lean/FugledeThreeTransversal.lean) | [Mixed](Manuscripts/ThreeMixed.md) and [Transversal](Manuscripts/ThreeTransversal.md) |
+| A window times an arbitrary prime-power list | [prime_intersection](Lean/FugledeThreeUniversal.lean) | [Universal](Manuscripts/ThreeUniversal.md) |
 | Mask rigidity, partial isometries, rank loss, determinant factors and the simultaneous deletion criterion for an odd prime | [cyclic_reduction](Lean/FugledeBlocksTheorem.lean), [rank_loss](Lean/FugledeBlocksLoss.lean) | [Blocks](Manuscripts/Blocks.md) |
 | Total valuation budget, at most one active position when the cardinality is below the prime squared, and short spectral tests | [short_trials](Lean/FugledeDigitsEnd.lean), [odd_project](Lean/FugledeDigitsOdd.lean) | [Digits](Manuscripts/Digits.md) |
 | A single adaptive choice of shifts and a tiling lift for a fixed transverse factor | [one_witness](Lean/FugledeWitness.lean), [product_lift](Lean/FugledeProduct.lean) | [Reflection](Manuscripts/Reflection.md) |
