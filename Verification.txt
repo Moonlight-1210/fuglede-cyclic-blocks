@@ -1,0 +1,135 @@
+Lean 4.33.1
+mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+
+5D1C7C9B11C95B348E9407AC099FE3EB8869B330519B05BF7D72F590F261C3B2  Fuglede.lean
+'Fuglede.central_compression' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fuglede.split_compressions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fuglede.classify_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fuglede.hadamard_compressions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fuglede.hadamard_integers' depends on axioms: [propext, Classical.choice, Quot.sound]
+277F6D3C3599D1D7490972AA47F6E32A303E421924D5A4486FC84895A8AADE4A  FugledeBlocks.lean
+'Fuglede.Blocks.split_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fuglede.Blocks.Split.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+4F49EE717C043CE07D4F9CBCCF8D9D1707EF9512CA721EF1CB6DAD48B1A645B7  FugledeBlocksForm.lean
+'Fuglede.Blocks.hadamard_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fuglede.Blocks.Form.simultaneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fuglede.Blocks.Form.coupled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fuglede.Blocks.Form.scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fuglede.Blocks.Form.corner_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+7C393CFC5DC800C2625EFB8BE4730A25FBB9F5303793AFFDCB9B6C58043D3AF5  FugledeBlocksDet.lean
+'Fuglede.Blocks.det_units' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fuglede.Blocks.det_scales' depends on axioms: [propext, Classical.choice, Quot.sound]
+0A79D2E4D2916ADDCC1A08F9FEE20F346542EE7009C05672677484C56980A31C  FugledeBlocksFactor.lean
+'Fuglede.Blocks.Form.factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fuglede.Blocks.Form.det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fuglede.Blocks.hadamard_determinant' depends on axioms: [propext, Classical.choice, Quot.sound]
+132C72B25B585794BD1D27048F56E33ADEEFD6900F6C6013C866E517998CF8BF  FugledeBlocksCorner.lean
+'Fuglede.Blocks.frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fuglede.Blocks.transition_unitary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fuglede.Blocks.parent_determinant' depends on axioms: [propext, Classical.choice, Quot.sound]
+814A422B6C212920F313EA1F428E93974BE3B184794CA38C2971A63FAF1F8E2C  FugledeBlocksParent.lean
+'Fuglede.Blocks.ambient_determinant' depends on axioms: [propext, Classical.choice, Quot.sound]
+07F3A8FD749F7BBA70D86E01AE69F8CD87FE5CF34674D6C47092868BE4A5AEC0  FugledeRank.lean
+'Fuglede.trace_nat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fuglede.crossed_ranks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fuglede.axis_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fuglede.local_multiplicities' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fuglede.difference_divisibility' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fuglede.valuation_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fuglede.one_active_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+96EC28EAA9EFF90D972F968005E342A71F128E8B30C8BD996A2E1FD68F84E03F  FugledeCyclic.lean
+'Fuglede.Cyclic.restricted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fuglede.Cyclic.spectral_crossed' depends on axioms: [propext, Classical.choice, Quot.sound]
+2097B3CAFAF357D65EC30D6125050F1BCFCBC467950542063A68C9315FD33EDA  FugledeEdge.lean
+'Fuglede.Cyclic.nonexceptional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fuglede.Cyclic.edge_response' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fuglede.Cyclic.band_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+4A2BECAAD5232F53E3283E682A1A847309C0539C80D811E73C5732C7218D447D  FugledeBlocksEdge.lean
+'Fuglede.Blocks.cyclic_common' depends on axioms: [propext, Classical.choice, Quot.sound]
+F187E7C971E7BE57EB39E77E00E65B5B823BB1CD6AEC67A9A36F4ECDF51588CD  FugledeCofactor.lean
+'Fuglede.Cofactor.no_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fuglede.Cofactor.minimum_child' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fuglede.Cofactor.data_of_active' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fuglede.Cofactor.unique_layer' depends on axioms: [propext, Classical.choice, Quot.sound]
+521F69BC7FCF4B6B14A99BF33026F3E718287CC99DF29CEDA825F93B468BE7A3  FugledePath.lean
+'Fuglede.Path.chain_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fuglede.Path.chain_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fuglede.Path.mask_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fuglede.Path.mask_determinant' depends on axioms: [propext, Classical.choice, Quot.sound]
+FD483FFE9C33D8080275DFB246667DCA4083C35DDEFF664E952C9E9F5AC8FF90  FugledeDigits.lean
+'Fuglede.Digits.extremal_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fuglede.Digits.valuation_from_masks' depends on axioms: [propext, Classical.choice, Quot.sound]
+A5FCD32FF28B23C2E88B215B7850CE231E75EBAC244FB3F109FAB3F6609368A6  FugledeDigitsMasks.lean
+'Fuglede.Digits.scalar_of_trace_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fuglede.Digits.flat_of_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fuglede.Digits.Shape.valuation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fuglede.Digits.Shape.replace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fuglede.Digits.Shape.deletion_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+EDEE3EE890AEC25CCE5EEF7C899858B359669CE0FCF297ACB4A62C5F5B3B35D5  FugledeDigitsAssembly.lean
+'Fuglede.Digits.Tower.assembly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fuglede.Digits.Tower.chain_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fuglede.Digits.Tower.factorization' depends on axioms: [propext, Classical.choice, Quot.sound]
+98CC3A1B38AAF19AC860E9DBB56A48E3106685A751038CC8989E61AFEFECCF93  FugledeDigitsLift.lean
+'Fuglede.Digits.tiles_iff_bijective' depends on axioms: [propext]
+'Fuglede.Digits.lift_iff' depends on axioms: [propext, Quot.sound]
+'Fuglede.Digits.lift_common' depends on axioms: [propext, Quot.sound]
+'Fuglede.Digits.lift_spectral' depends on axioms: [propext, Quot.sound]
+'Fuglede.Digits.digit_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fuglede.Digits.lift_digits' depends on axioms: [propext, Classical.choice, Quot.sound]
+833758ABDDDBA204A65B541AEA6A884DD8E9CCE62A95ADCAF4ABE2FD0C97AFEB  FugledeDigitsRecovery.lean
+'Fuglede.Digits.peel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fuglede.Digits.local_unitary' depends on axioms: [propext, Classical.choice, Quot.sound]
+559077D5493F6142D5BEB338959CD27AC7B85BEBFAD4DF97A237CACE28D46872  FugledeDigitsOrder.lean
+'Fuglede.Digits.visible_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fuglede.Digits.visible_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fuglede.Digits.visible_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fuglede.Digits.invisible_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+874354AB5C14B87EFA6FA38FDFB2DCBAFAEB60401BC92114C1E0969393DEC763  FugledeDigitsSelection.lean
+'Fuglede.Digits.picked_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fuglede.Digits.recovered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fuglede.Digits.full_character' depends on axioms: [propext, Classical.choice, Quot.sound]
+47F589B46E544EBEA7AD00719B3C0149A49B797BD0F9C33F4FF5AE4554BC9AD1  FugledeDigitsTheorem.lean
+'Fuglede.Digits.simultaneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fuglede.Digits.total_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fuglede.Digits.small_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fuglede.Digits.common_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fuglede.Digits.Spectral.injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fuglede.Digits.lift_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+DAC052F655056383A4921BD268248555200B14414B05AB3D17C23943042C82D3  FugledeDigitsBridge.lean
+'Fuglede.Digits.Tower.reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+8A94F9C24F2655452E23C491850FD30157A424C8C903B6A1599FDDAC9961D43B  FugledeSwitch.lean
+'Fuglede.Switch.exact_pattern' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fuglede.Switch.quota' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fuglede.Switch.mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+3DF410ACED9D9137E6FFFD501186971460F6D40A7CBD3F112DAB46F474C4CB3F  FugledeReflection.lean
+'Fuglede.Switch.original_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fuglede.Switch.compressed_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fuglede.Switch.reflect_quota' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fuglede.Switch.reflect_mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+6B783E05C4A89B8F76E23558B507EA103F0A75CB37CB63FDC1D41816C224CFC3  FugledeQuota.lean
+'Fuglede.Switch.zeros_divide' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fuglede.Switch.exact_zeros' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fuglede.Switch.reflect_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+DF2844148BB39D395CC43892829574279C78A9521795B9090880927332D0A875  FugledeDigitsCM.lean
+'Fuglede.Digits.packed_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fuglede.Digits.reflect_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fuglede.Digits.shape_CM' depends on axioms: [propext, Classical.choice, Quot.sound]
+CDE0FFD0955DB4E2069F555BCADCFCF91E59B4460163408237EB47045F7D27B8  FugledeSparse.lean
+'Fuglede.Sparse.period_x' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fuglede.Sparse.three_axis_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+6A5C8EC4D9769ED6138D50DB37B932A01B2A7A1D2B2BA216C59D5B91877536AB  FugledeThree.lean
+'Fuglede.Three.sibling_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fuglede.Three.line_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fuglede.Three.mixed_marginals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fuglede.Three.incompatible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fuglede.Three.isolated_digit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fuglede.Three.strict_capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fuglede.Three.packing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fuglede.Three.common_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+990AF470BF3999DB4346A1A9F304897AAF45DEBD4386FDD72187F74964FF103E  FugledeThreeFourier.lean
+'Fuglede.Three.box_of_fourier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fuglede.Three.incompatible_fourier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fuglede.Three.primary_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fuglede.Three.column_varies' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fuglede.Three.cyclic_capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fuglede.Three.local_prime_capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
