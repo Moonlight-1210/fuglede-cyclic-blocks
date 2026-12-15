@@ -1,19 +1,22 @@
 # Fourier blocks and digit compression in cyclic spectral pairs
 
-Research in progress on the spectral-to-tiling direction of Fuglede's conjecture. **The general one-dimensional problem is open in this project.** The statements here concern finite cyclic groups. The repository includes AI-assisted proofs and mathematical notes. No peer review or priority claim is implied.
+Research in progress on the spectral-to-tiling direction of Fuglede's conjecture. **The general one-dimensional problem remains open in this project.** Results here concern finite cyclic groups. The repository includes AI-assisted proofs and notes. No peer review or priority claim is implied.
 
-## What is checked
+## Checked paths from cyclic row orthogonality
 
-- The Hadamard mask theorem in a complex star algebra, its partial-isometry normal form and finite matrix determinant are in [Blocks](Lean/FugledeBlocks.lean), [Form](Lean/FugledeBlocksForm.lean) and [Factor](Lean/FugledeBlocksFactor.lean).
-- [Cyclic](Lean/FugledeCyclic.lean) and [Edge](Lean/FugledeEdge.lean) derive restricted orthogonality and the first crossing identity using actual character sums.
-- [Digits](Lean/FugledeDigitsTheorem.lean) proves simultaneous digit selection from a determinant shape. [CM](Lean/FugledeDigitsCM.lean) handles reflection of specified pure and mixed tests. The hypotheses of each theorem matter. In particular a tiling after an arbitrary nonlinear compression alone does not justify lifting.
-- [Three](Lean/FugledeThree.lean) and [ThreeFourier](Lean/FugledeThreeFourier.lean) develop conditional three-prime packing and local capacity tests.
+| Topic | Lean entry point | Mathematical notes |
+| --- | --- | --- |
+| Mask rigidity, partial isometries, rank loss, determinant factors and the simultaneous deletion criterion for an odd prime | [cyclic_reduction](Lean/FugledeBlocksTheorem.lean), [rank_loss](Lean/FugledeBlocksLoss.lean) | [Blocks](Manuscripts/Blocks.md) |
+| Total valuation budget, at most one active position when the cardinality is below the prime squared, and short spectral tests | [short_trials](Lean/FugledeDigitsEnd.lean), [odd_project](Lean/FugledeDigitsOdd.lean) | [Digits](Manuscripts/Digits.md) |
+| A single adaptive choice of shifts and a tiling lift for a fixed transverse factor | [one_witness](Lean/FugledeWitness.lean), [product_lift](Lean/FugledeProduct.lean) | [Reflection](Manuscripts/Reflection.md) |
+| A common complement for translated rectangular layers, including a certified pair of orthogonal rows that cannot be extended | [translated_layers](Lean/FugledeThreeTranslates.lean), [no_extension](Lean/FugledeThreeExample.lean) | [Three](Manuscripts/Three.md) |
+| Common complements for sums of masks with an admissible window and a prime-power transversal | [intersection](Lean/FugledeWindow.lean), [power_intersection](Lean/FugledeWindowPower.lean) | [Windows](Manuscripts/Windows.md) |
 
-See the [literature audit](Manuscripts/Literature.md) for prior results, including the recent common-complement proofs for cardinality pqr and the overlap of the elementary cofactor test. Files are independent Lean modules with explicit local imports. The first checkpoint does not yet join all steps into one theorem.
+The hypotheses in each statement matter. A tiling after an arbitrary digit compression alone does not imply a tiling before compression. The broader three-prime transversal argument has additional conditions and its verification status is detailed in the notes. The [literature audit](Manuscripts/Literature.md) includes recent common-complement proofs for cardinality pqr and the overlap of the elementary cofactor test.
 
 ## Reproduction
 
-[Verification.txt](Verification.txt) records source SHA-256 digests and selected axiom reports from local Lean 4.33.1 checks with the pinned Mathlib checkout. The source archive uses the exact bytes checked on Windows. To rebuild on a POSIX machine with elan, Git and Python 3.10+ run
+[Verification.txt](Verification.txt) records source SHA-256 digests and selected axiom reports from local Lean 4.33.1 checks with the pinned Mathlib checkout. The archive uses the exact source bytes checked on Windows. Rebuild on a POSIX machine with elan, Git and Python 3.10+ using
 
 ~~~sh
 lake update
